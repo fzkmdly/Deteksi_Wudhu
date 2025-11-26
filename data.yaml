@@ -1,0 +1,14 @@
+names:
+- Membasuh Kaki
+- Membasuh Kepala
+- Membasuh Lengan dan Tangan
+- Membasuh Muka
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: praktik_wudhu
+  url: https://universe.roboflow.com/praktikwudhu/praktik_wudhu/dataset/7
+  version: 7
+  workspace: praktikwudhu
+train: ../images/train
+val: ../images/valid
